@@ -2,7 +2,7 @@
 
 **一架无人机、两道移动的门、八次深度拍摄机会。** 如果等到更接近门口再拍，位置预测可能更准，但留给无人机调整速度和高度的时间也更短。AeroNav 在六自由度仿真中研究无人机何时拍摄、如何利用迟到的观测，以及何时值得改变飞行动作。
 
-[下载双轨迹回放](https://raw.githubusercontent.com/driver1895/UAV-assisted-Unloading-Optimization-Based-on-Reinforcement-Learning/main/research/results49k/index.html) · [最新实验报告](research/results49l/README.md) · [运行与复查](docs/reproduction.md) · [在线控制器](research/v4/twostep/live.py)
+[下载双轨迹回放](https://raw.githubusercontent.com/driver1895/AeroNav/main/research/results49k/index.html) · [最新实验报告](research/results49l/README.md) · [运行与复查](docs/reproduction.md) · [在线控制器](research/v4/twostep/live.py)
 
 ![同一时刻选择等待 400 毫秒和 3.05 米每秒的目标前速。只改变第二道门接下来的运动，左侧通过，右侧碰撞。](docs/flight.gif)
 
@@ -28,7 +28,7 @@ GitHub 文件页显示 HTML 源码。点击文件页的 **Download raw file**，
 建议使用 Python 3.11。在虚拟环境中运行以下命令，无需 GPU、PyTorch 或 C++ 编译器。
 
 ```bash
-git clone https://github.com/driver1895/UAV-assisted-Unloading-Optimization-Based-on-Reinforcement-Learning.git AeroNav
+git clone https://github.com/driver1895/AeroNav.git AeroNav
 cd AeroNav
 python -m pip install -e .
 python scripts/check_results.py
