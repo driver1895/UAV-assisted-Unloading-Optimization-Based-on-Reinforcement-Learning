@@ -1,0 +1,61 @@
+{
+  "cfg": [
+    2.8,
+    1,
+    1.5,
+    0.5,
+    1
+  ],
+  "fitted": {
+    "development.csv": "042713700688db917dc9120204fcb800c5fc3e054aaa6121927164b41105130a",
+    "models/direct_history.pt": "078c0011535522593ad608e0b3228c40e9f94167543e784ec635024cb7485a69",
+    "models/direct_summary.pt": "9065e14975202a3116c54b6c16b926729c8f570b21055f1838683f8ff93dffe5",
+    "models/factor_history.pt": "904fc77622ecad670cbcdd238ef8c8b8de3b02005ff1d4bf339a308acd32aaea",
+    "models/factor_summary.pt": "7078991ab8d953d6bff522e6ac283050092bf34e31c36e6bcbd1d0c67a5299fc",
+    "selection.json": "642fb9fdc5add42274bfe268c63c2c5bc2319207e2bbf54e1db766c88a5a4c23"
+  },
+  "j_threshold": 0.04,
+  "selection": {
+    "dev_pass": false,
+    "head": "factor",
+    "pooled_brier": {
+      "direct": 0.31078980489399954,
+      "factor": 0.3074952247206878
+    },
+    "threshold": 0.0
+  },
+  "sources": {
+    "research/results49j/lock.json": "cf2354de241493131315db501445c7e58e1cf46692fb54c04a922f73f051b661",
+    "research/results49k/ambiguity.json": "f96d0d00f624553a27180955ac4c86c7ed12449bb3ba50209686caec2e317098",
+    "research/results49k/diagnostics.md": "f4419a693426851afa9753d9e5d7148b4c8421223d7c1efeb8707ad5f5a70ee4",
+    "research/results49k/j_ranking.csv": "b43acd95ee9334718dfae459ad43693daa70b1e986248a537f70461403a69662",
+    "research/results49k/protocol.md": "a03af5ecd8f255a1e9448375ceae17d6cf2d501b2182a73b9e62346a6d295d7e",
+    "research/results49k/repeat.md": "83592b232231381c59b12faf2622b305e67834b60f95ff524bb6959d76332e51",
+    "research/results49k/repeated.csv": "7ca42d886591d038f3aab88d6be1d703c53b0658f0b127607e6a658d7ae60c85",
+    "research/results49k/repeated.npz": "9faa9a5405642d052b86e0abaa0cd17327f9e0b58256d26bf86b8eda3690b709",
+    "research/results49k/train.npz": "c68903c926cc6045425dbf41c24a7df0d51025c7b11aab6b037bb1d7feb1e8bf",
+    "research/results49k/valid.npz": "102fac4a4d732af0b080837b70ccd13de0f2446f733c5368b12396c1999ca626",
+    "research/v4/braking/safety.py": "f57b77a6c4ec4018c88ab25ffa489812287ff1561e6dabc8c06cf6d3f8f1c8a7",
+    "research/v4/conditional/cost.py": "5dbf67cdf00ba4656e901a545eea06e28f9cfd46f1c0ce5151c4f7303c609802",
+    "research/v4/decision/options.py": "b8c0f73cdd7fe8164df49ede32d0ca685e3cbcf7e01be506e9fd160a57b11c80",
+    "research/v4/decision/tree.py": "f995c29a55752601cebaa3956db444bcc6cd243d23216a120e52d0d7624b8e30",
+    "research/v4/dynamic/env.py": "3c893e633bef7154743fb31d926e4abb5b8c6674097697fbae74066beb38d2fa",
+    "research/v4/dynamic/vision.py": "04aaa7356324a2b0c072ea7e8ac78f37097a1ebfd8676a65c792a271d3812156",
+    "research/v4/joint/memory.py": "0debee99758c8185df5c14050be8b5154fada9126e045c44918cd0b69dff64e6",
+    "research/v4/lookback/branches.py": "9034c7ce24eb1da4c5d017763441e3df577465d6c2df7f8a68ad9712e390a688",
+    "research/v4/lookback/collect.py": "17a0d80b30f391adaf9b4addcacf3d2f1cceabe9dacaa44306afff124a1af688",
+    "research/v4/lookback/confirm.py": "618d201dbcc4b17b08870b2ea39d44f8d7ed57dc134a03f6ef10c959a80c8916",
+    "research/v4/lookback/develop.py": "2b71727ed07ad527c465770a671e612f6863122c14365ef16df70d255e0e2ab5",
+    "research/v4/lookback/diagnose.py": "95a761f2d0d3fd43d8f830f805915467348e07f7adccb72ff87923e4b09f4d70",
+    "research/v4/lookback/evaluate.py": "fd9c47b28ec4aaff7b1440cb16633ee18b616eb764ee58b357b70eb3c6236aaf",
+    "research/v4/lookback/freeze.py": "5c99d0bc094293477bdd77e2d5abebae6149458ae119c6994e712f154e5d93db",
+    "research/v4/lookback/policy.py": "4ea32acbee10ded822e927c08953cbde200812b6a6e42d77b325b3da2aa6e845",
+    "research/v4/lookback/records.py": "1cb188d565b551d929544f68ee9b3d3f60557387f202d182a0decc48ef1d6200",
+    "research/v4/lookback/repeat.py": "b11117503cd19c8e941ffb8447b7f0a01b3576a9aab1176d093529e4d4621b7f",
+    "research/v4/lookback/report.py": "e9645aba86b633fd7d5ab77b36cfbeb31272d6390901a9fc72d4910b2916297c",
+    "research/v4/replan/control.py": "547af9989ff17e0835a860fae968d6fd5febb11e6a6f617dd3b408fbd499f5be",
+    "research/v4/replan/forecast.py": "2775f2ab11dfd040e1179fd5a4a865e7cbca1d5252973f2416e9281896095389",
+    "research/v4/replan/tree.py": "a9c4b5b9334c52db3bb4c3d85157fbdd22d5f9945e60fa7e6ebd672e5a81157a",
+    "research/v4/timing/control.py": "e7cbd61394b462e8018b47205ef3d7dca2b8cbfe2b841ac821bf2f5c01a65eec"
+  }
+}

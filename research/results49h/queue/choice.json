@@ -1,0 +1,12 @@
+{
+  "eligible": 2056,
+  "files": {
+    "dev.npz": "c0b8f6f4cb783de2a54ea4c35493558a27b9911b968f0da42425563bfdfd1a68",
+    "grid.csv": "c6a571c9b32f092c40823ecd83be01bb71a553d60db425dd7c6613f86dda9ea7",
+    "world.json": "299a7e1a1cb04308d9d6259ceebdb734e8b32cb6f25873432630f42283ee9197"
+  },
+  "params": [
+    2.4,
+    0.5
+  ]
+}

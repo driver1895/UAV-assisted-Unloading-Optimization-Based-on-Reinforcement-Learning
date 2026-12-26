@@ -1,0 +1,15 @@
+{
+  "first": 951001,
+  "lags": [
+    0,
+    200,
+    400
+  ],
+  "sessions": 128,
+  "size": 160,
+  "sources": {
+    "lock.json": "2a24d5ecf95896a9adae10507e84af2c8fbb6bdd7f35e8c523be4a4a33c11a0f",
+    "protocol.md": "e8fb6327c8732a1c1b2d420124a862007e569c73376aae4daa8e67f0b66c54f2",
+    "world.py": "660da0f4a12065b2bce0798c9b995cffaa0df3962d8c1a35eee93990281c16a5"
+  }
+}

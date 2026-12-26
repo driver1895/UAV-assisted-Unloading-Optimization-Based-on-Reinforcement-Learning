@@ -1,0 +1,27 @@
+{
+  "lock": "164c4e6db37d1224f57609efb1460aa0bcd24fda4c2848238c7d3ef3c8597f7d",
+  "milliseconds": {
+    "geometry": {
+      "p50": 0.0141,
+      "p95": 0.02216999999999998,
+      "p99": 0.028884999999999994
+    },
+    "history": {
+      "p50": 1.17265,
+      "p95": 1.4967999999999986,
+      "p99": 1.8749879999999999
+    },
+    "summary": {
+      "p50": 1.17725,
+      "p95": 1.5276649999999998,
+      "p99": 1.881362
+    }
+  },
+  "numpy": "2.3.5",
+  "python": "3.11.0",
+  "samples_per_arm": 1024,
+  "scope": "choose(x, stage=0), one previously prepared validation input",
+  "torch": "2.8.0+cpu",
+  "torch_threads": 1,
+  "warmup_per_arm": 100
+}

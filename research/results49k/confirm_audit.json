@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "confirm_pairs.csv": "5149a8b3f869c6cdb4a1df1faab595d061da86d58f63a1531dd0abb165da5390",
+    "confirm_predictive.csv": "7407621d8494d7bbc7736cd3aa45f77aee1c675b173d2f5e9abd134fcc0cbfb1",
+    "confirm_ranking.csv": "0283a9ed437d606008c2e1ec3489eedef07f40cab1ab894dc658824b4eface1b",
+    "confirm_raw.npz": "beb77352f7c42c19a9a95bb9b877d2b86f6d7b21e12b0285dd7d6acbc5434af2",
+    "confirm_summary.csv": "7f0b307f5fab5dbd3d1882b76471b7ff89e83bae31d6f6f3f5ed36759217a09d"
+  },
+  "deployment_accepted": false,
+  "development_pass": false,
+  "direct_flights": 76800,
+  "first": 56000001,
+  "last": 56019200,
+  "layouts": 19200,
+  "max_speed_error": 0.0,
+  "mismatches": 0,
+  "predictive_improvement": false,
+  "root_outcomes": 104886,
+  "tag": "164c4e6db37d1224f57609efb1460aa0bcd24fda4c2848238c7d3ef3c8597f7d",
+  "triggers": 11654
+}

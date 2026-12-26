@@ -1,0 +1,132 @@
+{
+  "0.05": {
+    "lost": {
+      "fixed_history_mask": -111,
+      "fixed_joint_mask": -15,
+      "interaction": 96,
+      "ranking": -63.0,
+      "selection": -36.0,
+      "total": -99
+    },
+    "net": {
+      "fixed_history_mask": 74,
+      "fixed_joint_mask": 12,
+      "interaction": -62,
+      "ranking": 43.0,
+      "selection": 34.0,
+      "total": 77
+    },
+    "rescued": {
+      "fixed_history_mask": -37,
+      "fixed_joint_mask": -3,
+      "interaction": 34,
+      "ranking": -20.0,
+      "selection": -2.0,
+      "total": -22
+    }
+  },
+  "0.1": {
+    "lost": {
+      "fixed_history_mask": -172,
+      "fixed_joint_mask": -26,
+      "interaction": 146,
+      "ranking": -99.0,
+      "selection": -62.0,
+      "total": -161
+    },
+    "net": {
+      "fixed_history_mask": 108,
+      "fixed_joint_mask": 14,
+      "interaction": -94,
+      "ranking": 61.0,
+      "selection": 33.0,
+      "total": 94
+    },
+    "rescued": {
+      "fixed_history_mask": -64,
+      "fixed_joint_mask": -12,
+      "interaction": 52,
+      "ranking": -38.0,
+      "selection": -29.0,
+      "total": -67
+    }
+  },
+  "0.2": {
+    "lost": {
+      "fixed_history_mask": -259,
+      "fixed_joint_mask": -77,
+      "interaction": 182,
+      "ranking": -168.0,
+      "selection": -139.0,
+      "total": -307
+    },
+    "net": {
+      "fixed_history_mask": 168,
+      "fixed_joint_mask": 45,
+      "interaction": -123,
+      "ranking": 106.5,
+      "selection": 71.5,
+      "total": 178
+    },
+    "rescued": {
+      "fixed_history_mask": -91,
+      "fixed_joint_mask": -32,
+      "interaction": 59,
+      "ranking": -61.5,
+      "selection": -67.5,
+      "total": -129
+    }
+  },
+  "0.35": {
+    "lost": {
+      "fixed_history_mask": -337,
+      "fixed_joint_mask": -174,
+      "interaction": 163,
+      "ranking": -255.5,
+      "selection": -186.5,
+      "total": -442
+    },
+    "net": {
+      "fixed_history_mask": 216,
+      "fixed_joint_mask": 115,
+      "interaction": -101,
+      "ranking": 165.5,
+      "selection": 90.5,
+      "total": 256
+    },
+    "rescued": {
+      "fixed_history_mask": -121,
+      "fixed_joint_mask": -59,
+      "interaction": 62,
+      "ranking": -90.0,
+      "selection": -96.0,
+      "total": -186
+    }
+  },
+  "live": {
+    "lost": {
+      "fixed_history_mask": -355,
+      "fixed_joint_mask": -109,
+      "interaction": 246,
+      "ranking": -232.0,
+      "selection": -288.0,
+      "total": -520
+    },
+    "net": {
+      "fixed_history_mask": 230,
+      "fixed_joint_mask": 72,
+      "interaction": -158,
+      "ranking": 151.0,
+      "selection": 102.0,
+      "total": 253
+    },
+    "rescued": {
+      "fixed_history_mask": -125,
+      "fixed_joint_mask": -37,
+      "interaction": 88,
+      "ranking": -81.0,
+      "selection": -186.0,
+      "total": -267
+    }
+  }
+}

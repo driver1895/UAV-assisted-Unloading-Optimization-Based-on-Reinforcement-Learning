@@ -1,0 +1,17 @@
+{
+  "files": {
+    "background.npz": "823144a420514c3d383652e4aa0464f0e470591e6243c11d026b53d8cdcf585d",
+    "background.py": "f843ecd40aa7a68e5842ebbd81ed146e2cf883947ef0f0d995c9b4df5943fccc",
+    "bootstrap.py": "f1c7567154ddecc33567db1d741231d61894d0db736d36816cbf596ef011f789",
+    "choice.json": "cf36573053a54ab4304ccbba02a279227ff5d105453e4938890fddb7dd789c3b",
+    "coverage.md": "d85f3d3bcc75963aa7c001176446e6cb67338e7bcdfe54dc891dfd7debbc22f5",
+    "evaluate.py": "e4f123a6ce6c2334961d96abe0f1a19a5ea58217b81ee2e02800b60bbbfe1ddd",
+    "policy.py": "4e363d3b390c4d0d8ed62ea68facf8bc51d6f63a05a7ca1d7099a5f075b24288",
+    "test.npz": "4c2b176aa215f151598ce50598629d81df7eaba7f5ece7c550b332350bf6b54d",
+    "world.json": "299a7e1a1cb04308d9d6259ceebdb734e8b32cb6f25873432630f42283ee9197"
+  },
+  "params": [
+    2.4,
+    0.5
+  ]
+}

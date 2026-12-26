@@ -1,0 +1,9 @@
+{
+  "dev_pass": false,
+  "head": "factor",
+  "pooled_brier": {
+    "direct": 0.31078980489399954,
+    "factor": 0.3074952247206878
+  },
+  "threshold": 0.0
+}

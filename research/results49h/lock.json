@@ -1,0 +1,32 @@
+{
+  "cfg": {
+    "blind": [
+      2.1,
+      0.7
+    ],
+    "dynamic": [
+      2.1,
+      0.65
+    ],
+    "static": [
+      2.1,
+      0.8
+    ]
+  },
+  "files": {
+    "evaluate.py": "3d47e4cdeb38bb91d9ae4ecb7c7482dff13a1c1205ba02c53daa1033b8310737",
+    "flights.npz": "2aacdc6d217e21eb43aa0c7ee408ad3d103d24fc118df7a1cbd2643e9cd0e01e",
+    "policy.py": "386d0c4f02285f73d8509c9e69d68e9d9fbd7e52171b321694be145e9bac8ff7",
+    "replay.py": "ccf006b025ff1d117cc1965286044772a9ca67aa96671b5aee727ed10fb68114",
+    "selection.json": "7d402407fc423bf4e4efb40a4fb72b7a48fefde9d0e425898a08a6975b905598",
+    "tune.py": "0c3187617485e55d4b33b8ec06edf39eebc3afd9014ec9996c564c7b4179b9a5",
+    "world.json": "bce1c8de484bff666c03d96cbabc5a06977d54e8228a1ee6fc75adff4d98bdfd"
+  },
+  "seed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

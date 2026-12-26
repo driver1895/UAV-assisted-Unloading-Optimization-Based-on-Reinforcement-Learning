@@ -1,0 +1,26 @@
+{
+  "cfg": [
+    2.8,
+    1,
+    1.5,
+    0.5,
+    1
+  ],
+  "dev_pass": false,
+  "sources": {
+    "development.csv": "fd2efe9a7b35564aa3d9ddce94cabe257feb4716b1d0b1888e0bf5fdb3f06fc0",
+    "models/paired_0.pt": "aa2513a726467d308b59ad4003c19ed10938ca971db8d78337943a4a2c0e3e9d",
+    "models/paired_1.pt": "84a76f46215cf119ed3105216402d51389a2937c8126b79f6843f39a15033ebe",
+    "models/paired_2.pt": "30557f53fd74fb595eba4557e6dfd99bd7a46a6ce9625735fc0eba01b34dc610",
+    "models/paired_3.pt": "979804d1f08792d503f424d0f8a274fb3599b704becbd33d0097823aa52e221b",
+    "models/paired_4.pt": "5d60f0be4ca486dd1253fefd9e248c356e5020264d594002599440006181aa67",
+    "research/results49i/lock.json": "6d9d1edaf1cb7cf253841e3a30f4606ed41c9f45afe91c21fbdc4c9e461b6442",
+    "research/results49i/tables/train.npz": "33b5a5085640a386b1664ea485e0fd47a357865dd842c6634d839ab802dad505",
+    "research/results49i/tables/valid.npz": "74dcbb06a31bdfda2b643ddf165dfdf341c9977fe66d5083b5fde12784fd5100",
+    "research/results49j/protocol.md": "8c9f5fe947744ceb693d8dffc39a95593a67fdac3e27ce4a5f32dc21e7e82555",
+    "research/v4/uplift/confirm.py": "33f025587afcd2879cb610c9308478d0cb26ab5fca38b80487c076d1cbfe953a",
+    "research/v4/uplift/develop.py": "bf975dd028786cc82fa45bda65abfc24611c1bb3b9ad079cf8a08290f90b4520",
+    "research/v4/uplift/policy.py": "9f214745e0ae5f243a26ab0d885c17f1f689fc1ec3d8021a8f74319039409bad"
+  },
+  "threshold": 0.04
+}

@@ -1,0 +1,19 @@
+{
+  "budget": 6,
+  "eligible": 935,
+  "files": {
+    "valid.npz": "f4b2d80a6d27254e81a2806ec96b0e3092d19c85eded74d5cce09f33504e9227",
+    "validation.csv": "6f52f0aba6f0d7a09ed2f5635b4024220e081aeb9d21a7e5809dee02ed1c0632",
+    "world.json": "bce1c8de484bff666c03d96cbabc5a06977d54e8228a1ee6fc75adff4d98bdfd"
+  },
+  "geometry": {
+    "dynamic": [
+      2.1,
+      0.65
+    ],
+    "static": [
+      2.1,
+      0.8
+    ]
+  }
+}

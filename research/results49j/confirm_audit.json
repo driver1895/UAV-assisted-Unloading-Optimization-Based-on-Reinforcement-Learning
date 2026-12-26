@@ -1,0 +1,19 @@
+{
+  "accepted": false,
+  "artifacts": {
+    "confirm_pairs.csv": "c906c10410f7ad5e299cdb650f873ce0076675624f8ea0b0a02f3dcbc64a0164",
+    "confirm_raw.npz": "157ec834b68da9d5517e7a786141159422f0d975c9805eeca12c22e50cc6dcc6",
+    "confirm_summary.csv": "8f783ddbefefe7ccbc70a2169783dc615bbd3447b60390f069e23a3d0267f82d"
+  },
+  "blocks": 24,
+  "first_trigger_times_match": true,
+  "layouts": 3840,
+  "reachable_stage_times_valid": true,
+  "same_first_action": {
+    "geometry_selected": 3815,
+    "geometry_zero": 3751,
+    "zero_selected": 3776
+  },
+  "same_start_paths_and_outcomes_match": true,
+  "tag": "9dd5fa6c6a76508703a5acab98946cc5f6c0ff6e92548d630f0e573fd675ee08"
+}

@@ -1,0 +1,30 @@
+{
+  "artifacts": {
+    "confirm_budgets.csv": "93a33f977b78a8eaa2271adce63ade7dc036342641c3ce9fe41fab5f377c5237",
+    "confirm_calibrated_ci.csv": "518f8af3ea2ee4a36c45f91822d875f1abf001f18c3789dd41e43734263bd89d",
+    "confirm_calibration.csv": "ac5c4ea019a5f084ed4cc8de6744d5fb1f2b0f79f314ea04ebbe1dde2952633e",
+    "confirm_matched_ci.csv": "dba033bde93955aef2d68809d7fb1a4cb94b7299f5e7ea0bdc82515a0565b50f",
+    "confirm_pairs.csv": "1dc16d4b3df673aebf9d49dc4977ead3fd065a7b8011cbde12e0f5bef44b077b",
+    "confirm_raw.npz": "e88e9cbf4fea76543c6f367b4c18d368b5d6ad7331c54b0bc037361f8ecc0df1",
+    "confirm_reliability.csv": "97346966217b7287dde81e2bc927705a7c2447e8a96d4bd40cf37ad832bbc3a9",
+    "confirm_summary.csv": "7c2a08395fc790170571f33b974cadd7f0f1107717a383e33ee8d482f51d5813"
+  },
+  "deployment_accepted": false,
+  "development_pass": false,
+  "direct_flights": 192000,
+  "draws": 10000,
+  "first": 57000001,
+  "last": 57038400,
+  "layouts": 38400,
+  "max_speed_error": 0.0,
+  "mismatches": 0,
+  "ordered_tests_passed": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "root_outcomes": 210123,
+  "tag": "e25a4ccc982fb54953598b353d747866048142ca4792363475ebe55c0a333035",
+  "triggers": 23347
+}

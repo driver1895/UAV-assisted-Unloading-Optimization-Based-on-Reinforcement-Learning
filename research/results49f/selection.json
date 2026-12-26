@@ -1,0 +1,10 @@
+{
+  "arm": "r25",
+  "eligible": true,
+  "max_cost": 0.014975921752723664,
+  "max_timeout": 0.0,
+  "mean_success": 0.0011458333333333182,
+  "min_success": -0.00687500000000002,
+  "pass_dev": false,
+  "penalty": 0.25
+}

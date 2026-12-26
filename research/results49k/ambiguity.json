@@ -1,0 +1,17 @@
+{
+  "any_action_flips": 581,
+  "best_fixed_expected": 1046.0622222222223,
+  "earlier_second_gate": 602,
+  "future_informed_expected": 1047.4177777777777,
+  "geometry_flips": 184,
+  "inaccessible_expected": 1.3555555555555556,
+  "inaccessible_triggered_pp": 0.1126812598134294,
+  "natural_continuations_checked": 10827,
+  "prefixes": 1203,
+  "requires_future": 40,
+  "same_action_rescues_and_harms": 87,
+  "single_second_gate": 601,
+  "uniform_lost": 174.125,
+  "uniform_rescued": 51.5,
+  "unique_summary_vectors": 1203
+}

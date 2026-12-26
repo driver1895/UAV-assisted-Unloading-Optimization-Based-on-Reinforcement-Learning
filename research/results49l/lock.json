@@ -1,0 +1,45 @@
+{
+  "cfg": [
+    2.8,
+    1,
+    1.5,
+    0.5,
+    1
+  ],
+  "fitted": {
+    "budgets.csv": "2e116c29208edcfcb795e6ab9951f41f956caf8198512be4e9b6a039aef05075",
+    "calibration.csv": "d3799a7bca095f6b748372d68476c149a40cea8c313e528d17497ccf1b600415",
+    "development.csv": "fead9f4cfd6ddc99cbc35ca868ad5c85b704b6dcb9404929afb2d145064d53bd",
+    "folds.csv": "6c33bd0d7b683d0bd20d673bc54d36af3db8cc3c5c4397a9a334fd88431bf0c6",
+    "models.json": "ae8ba9804824628b89de2a0cee8900e110c58a7814a8308eee353b8a594407c1",
+    "oof.npz": "e857a69080a4c28e74423518b782c44923b9b07915f2e968af5cb68cb56559a5",
+    "reliability.csv": "16eb9fe5ee3db0bfecc4ae6d70f1dd277a52c047a39ca7279e9a0d3f36c3a409",
+    "timing_probe.csv": "0257113249bd3540ec02334bef31cb55b89e6d7ddc1d9995349a53b8796287ac"
+  },
+  "selection": {
+    "cal_history_threshold": 0.0,
+    "candidate": "joint",
+    "dev_pass": false,
+    "history_threshold": 0.0,
+    "rate": 0.2,
+    "threshold": 0.0030726192509139237
+  },
+  "sources": {
+    "research/results49k/lock.json": "164c4e6db37d1224f57609efb1460aa0bcd24fda4c2848238c7d3ef3c8597f7d",
+    "research/results49l/development.md": "3091a3e5aa3a31671cf381535cacda664a2ff7cb3a187b5c9aa0e87b60ea4fd6",
+    "research/results49l/protocol.md": "69a9f0a07e12b17ae1b7959c772856ab2c28d10c17d1160041cc48269674d5f2",
+    "research/v4/approach/spec.py": "255afd570936e2212b25c6dd19c876273db5c224f782b038323a6e425ebc9bf6",
+    "research/v4/calibration/compare.py": "63731059f436e26ea622be61a1efdc1fa66353128156c5d121ade91e0b72b0ef",
+    "research/v4/calibration/confirm.py": "72311b5d6379b01a87c3adbdb6b3ba012b162f632692d941941cce9f46da09c1",
+    "research/v4/calibration/crossfit.py": "e75d35b6fc68636bc61140c1845a1e6858d96d3702f000442726587a7e58283d",
+    "research/v4/calibration/develop.py": "6a61754ff1f3e90a6f6da63cd23f367867adb65d16db6fc4fbc7868596c93402",
+    "research/v4/calibration/freeze.py": "7d6958d8d4a094c6434dc3a62fe745ae756f3e0cb6c1a0497d11ae13da2f2ac5",
+    "research/v4/calibration/logit.py": "6d0345cd4fa7053d1c8a02e7be77c4253c86dc022225652bbe4cd088998956a8",
+    "research/v4/calibration/policy.py": "b9fd9df8beb4a4fe13f337d2a4f4e9643cd2163a7adebf027d578db47bd1c9fa",
+    "research/v4/calibration/probe.py": "8a4c7df247c51f76926842e8704ff5992c1624643c1b2b44bfad626d14075f91",
+    "research/v4/calibration/report.py": "eb762639c8b708089184dafeaa098e04b060ad2e120a957cb1441856ca064400",
+    "research/v4/calibration/timing.py": "d0d23e50837fbff319c290343068a0d88107b96ba00ab59442ac5830c5346b08",
+    "research/v4/conditional/spec.py": "5026a8c75aaebc15d855ec98e5b0556234be72931c55d6bdfad42dfce6e43de5",
+    "research/v4/window/score.py": "b7c8da7735a1293c7a3a73a0c2420b23f8ffd85803c43b2a974b41c082860dc8"
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aeronav-lab"
+version = "0.1.0"
+description = "Active depth sensing and closed-loop UAV navigation through moving gates"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+train = ["torch>=2.6,<3"]
+replay = ["onnxruntime>=1.15,<2"]
+figures = ["pillow>=10", "matplotlib>=3.7"]
+
+[project.scripts]
+aeronav = "aeronav.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["aeronav*"]

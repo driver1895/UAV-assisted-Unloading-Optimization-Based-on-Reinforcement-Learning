@@ -1,0 +1,60 @@
+{
+  "cfg": {
+    "fixed": 1,
+    "geometry": [
+      2.1,
+      0.7
+    ],
+    "pair": [
+      1,
+      1.0
+    ]
+  },
+  "files": {
+    "research/results49g/models/direct_0.pt": "a2ddd5244303a2d5252bd64109eeeccd9227fba2dfc7b1628cb36272a0aa53f7",
+    "research/results49g/models/direct_1.pt": "48b8a9179b3c37a98667286a57e7b39e62bd67528f6b39d9283568dc877c4d92",
+    "research/results49g/models/direct_2.pt": "691e72a2acf6c8bcfe854150e2d9291a64c9333f4738d3b23fa1f52edc78aca7",
+    "research/results49g/models/direct_3.pt": "d7d78423491bd8d8c86b038967bcde596f8600324c8962236938e22ad7a1e036",
+    "research/results49g/models/direct_4.pt": "a7cbdda9c7dea79f3fa5e8604cc9325def8dad5a2e3b596cfc6412e0dd05e69c",
+    "research/results49g/models/joint_0.pt": "4be2649993fa73844c3ff9f1ec282dac80f6d86607f59e58f10e0ffcd4f14772",
+    "research/results49g/models/joint_1.pt": "71635deb681d3e982f39449d1a2484ef53a3821192de4a330bd6b47f8baaaff0",
+    "research/results49g/models/joint_2.pt": "ff38a60cb4befcf7dd4d86098e6ad2de4951303b0b9fe9a33410f41586da7aeb",
+    "research/results49g/models/joint_3.pt": "44f061a6a94a95fe68b6769f4947a11c6be86f60c2f66692d7e70c3f7e34c45b",
+    "research/results49g/models/joint_4.pt": "a6e135ecfed01275718f81483148db074791b7e708043390821d85a4e4835e72",
+    "research/results49g/models/plain_0.pt": "eea1cc49b449c45bc6e19575eb13bcb08914823f892f7a4a26a6a39f968b431f",
+    "research/results49g/models/plain_1.pt": "fd887657ba262c970a2001c2cd028805e6f775d58aa7b419d165974ca2027721",
+    "research/results49g/models/plain_2.pt": "3f67181927c95fab7b811c7914d96d989d2fd0d8aa9dbe13892704a2d353facb",
+    "research/results49g/models/plain_3.pt": "4e15466b686ea53f37dd64cb31dc0c76728d31a6521766b68482ccfe9dbe6999",
+    "research/results49g/models/plain_4.pt": "81c3bdf1f806b03f6e51a8eb29671ce81b2fa1e406a3a01f674fb7bd691e165e",
+    "research/results49g/models/ppo108_0.pt": "a7e02f3398f1a34c11eb9be8d9e224a3be589df399d989a306ba907017c1c740",
+    "research/results49g/models/ppo108_1.pt": "7bd33bab537c395b3a0f71adb654980ac0b601070dce53045065bceefed958e1",
+    "research/results49g/models/ppo108_2.pt": "abc46d849e34fe65bfbc67fb90c76f6765d420f4dfa84a58a5efd6295e773cd4",
+    "research/results49g/models/ppo108_3.pt": "1cf74663fe32dc3e2b3b2b58fdacc205f7b0059cc6b6eb8607e815496b4729aa",
+    "research/results49g/models/ppo108_4.pt": "93a714b8ba0bebf754522eb0bceb5e82c27682b67cbf28769ede8e2ece94e650",
+    "research/results49g/models/ppo36_0.pt": "8e3a527c9b96137b4046a70dec34706571811237039f220f64df24fc2e9a0725",
+    "research/results49g/models/ppo36_1.pt": "c4bdfbaf96e73699c28dec859bea90c71739471ec4763c5292df00ff70ce6052",
+    "research/results49g/models/ppo36_2.pt": "974a0fe090c38125dab1538ec3b0949df597667502f0f7a880af3d1d21f68832",
+    "research/results49g/models/ppo36_3.pt": "da5e8704683dc7bad257308ecb25e9749b9b6162c66044d4ec2fc4e0a5e35579",
+    "research/results49g/models/ppo36_4.pt": "46f8d9d67479e37d25bcb7b8803add1bedd74fd962a9046557673aaf1a873033",
+    "research/results49g/models/schedule_0.pt": "2475b13ec3b7f453280e17b9e890230171d4aa4bd6700c244c5593515a493076",
+    "research/results49g/models/schedule_1.pt": "eb51dc79179b6992054778d812ca60f8f8b7302190c1659295c56a3eccad0703",
+    "research/results49g/models/schedule_2.pt": "187f662946b55968a380a8f9886a977166e80bfede156000c29cfdea882ff398",
+    "research/results49g/models/schedule_3.pt": "4adff5603c6990e86b8f78af23643cbbff6960648eeb766dc01dd6ba78af569b",
+    "research/results49g/models/schedule_4.pt": "3bb1534051cb3a7e0131d5ad418c3e4e2c111fe9cd12b3924aecc975193d0211",
+    "research/results49g/selection.md": "63218354e04744f83f88459d8319a191862a22ebef66201daa7be3355ce652b7",
+    "research/results49g/tables/train.npz": "4eba2a882bc3e04023ff063d51eddfad0610e78276fc0979057e4ef23ca41999",
+    "research/results49g/tables/valid.npz": "f4b2d80a6d27254e81a2806ec96b0e3092d19c85eded74d5cce09f33504e9227",
+    "research/v4/timing/__init__.py": "184f7ef753a010061e53be981d9aa26e5de346916967b522bc4f4a3177f0bebe",
+    "research/v4/timing/collect.py": "28708fbadea6f96bedb431e1fbf69eddd167895f09b2442eba11ba637aeaf461",
+    "research/v4/timing/confirm.py": "03767c4803933fe9f312fb0c189c50babf38444d1055b5c274eecf4a72b7f682",
+    "research/v4/timing/control.py": "e7cbd61394b462e8018b47205ef3d7dca2b8cbfe2b841ac821bf2f5c01a65eec",
+    "research/v4/timing/experiment.py": "c1be165ef93a183adb8cd92c5d32b3ed0ef83ea5b0d5d28ede269264d2916575",
+    "research/v4/timing/fields.py": "aa21d7bdd980b1ba2afd812ced29c1cf5cf6686cb897d625e6a3612f508fe097",
+    "research/v4/timing/kernel.py": "ba8d97e47ac474872e4593d86d8c0098be70cc55099c971f2296fd7d27097817",
+    "research/v4/timing/learn.py": "c877fb6b3845c006ac63070f4e8aec95f813c1b87af398020a00e61f5dd7efc7",
+    "research/v4/timing/policy.py": "d5ee9bab69bcf22140b2f949108782946f3c160a52c45d40462a83d5bd27e3a6",
+    "research/v4/timing/spec.py": "76e0e9e6610f9a0e8ceb618ca5146734f4c4a1d60eb1fb3626b6e274be7a69e3",
+    "research/v4/timing/train.py": "bba7af9fc3f8251b9373ad64849b88620f556f15ce7e0f282bf213e5050a281f"
+  },
+  "tag": "8581e11c28d9c9a65873fb73ec7904c2da2c244d6a34a76968929231f4e4ee7a"
+}

@@ -1,0 +1,32 @@
+{
+  "cfg": {
+    "fixed": 1,
+    "geometry": [
+      2.1,
+      0.7
+    ],
+    "pair": [
+      1,
+      1.0
+    ]
+  },
+  "files": {
+    "critic.py": "6f607c2b4c554c0b95168ef232338c341501d80d3a906e3c17477e2cd21db28d",
+    "lock.json": "2a4d77e87dbe9d048a83657bf631666f85ab300b4b1cfa41a17a0fad808fca47",
+    "no_clock_0.pt": "b7d9af57f2377fdbc42ff17bf17d920788e2ab1fb3ae53ea8085c3e39356cefd",
+    "no_clock_1.pt": "3fdd568245c5ff3b7599bc5982a30a0fd8aad33ff43b7315a1ab73a119f0702e",
+    "no_clock_2.pt": "196edca936b4ce0e3a639bd5fd4c5d468670eb15f49931de109c3a69b6e99559",
+    "no_clock_3.pt": "d4010f3c0f0faf6d12436f3ec3e8953d23ac3571ab378ca7cc87aa1687b96cac",
+    "no_clock_4.pt": "4b7abcfdf802384b94bc12d8ad671963d7c1f0db04ea5570fd1a7e23b353e4fa",
+    "protocol.md": "d2d3f31553929494defff3b4a015245b64629b32cb6af17fdef9b98243c02c8d",
+    "shared_0.pt": "ea494d0d1ad2fc17f862d9f9e138832f5e5b30c4324444dea80442e35f5a46f2",
+    "shared_1.pt": "cb963f7d7e1af9d8dcd06ce0b6bdb577c36b38a3a88a7eece73c95902924d44e",
+    "shared_2.pt": "0c35730eb46df5660dc929cad8bf18458d0fa545db22d6f0070e7e4609a1dfd4",
+    "shared_3.pt": "48a90a893831660a1563674249f748479014669e00f0458c4f0a622f6add9f95",
+    "shared_4.pt": "1d9d6f352992e0fe404c7bb96287f5e9ae5f22ff961f150043f3c519cb33004b",
+    "stable.py": "301731027ce621669229ab9090d447463959f563387c14e1104cb6baa0284a83",
+    "study.py": "6aac47d5e4d94c021fd5af9859b9d6b394f076e6de9df281c82c6bafa154adde",
+    "train.csv": "9e7ea7e60dc4d019f1a667743b447fa2c0c28567e3e270f35450eb7772f1d193",
+    "world.py": "1168e2533cdd2e21cbb8027093eb47fdf53e00a8587c9d82d3d5bf7ec7ae511f"
+  }
+}
